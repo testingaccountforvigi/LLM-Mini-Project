@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redhill Ask — Test lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css"></head>
+<body><div class="blobs"><i></i><i></i><i></i></div><div id="chrome"></div>
+<main class="lab">
+ <div class="lh"><div><h1 class="big">Test <span style="background:var(--pink);padding:0 10px;border-radius:14px;display:inline-block;transform:rotate(2deg)">lab</span></h1>
+  <p class="hint">Generate 30 answerable + 10 unanswerable questions from your documents, edit them, run all, then review manually.</p></div>
+  <button class="btn dark" id="gen">✨ Generate 30 + 10 questions</button></div>
+ <div class="stats" id="stats"></div>
+ <div class="bar"><button class="btn blue" id="runAll">▶ Run all</button><button class="btn" id="add">+ Add question</button><button class="btn soft" id="csv">⬇ Export CSV</button><button class="btn" id="clear">Clear</button><div class="prog"><i id="pg"></i></div><small id="pt" class="hint"></small></div>
+ <div id="list"></div>
+</main>
+<script src="/js/common.js"></script><script src="/js/tests.js"></script></body></html>
